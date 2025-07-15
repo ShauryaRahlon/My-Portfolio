@@ -25,7 +25,7 @@
         "projectSite": "https://medify-me.vercel.app/",
         "projectTitle": "Medify-me",
         "projectSlogan": "Take care of your health with Medify",
-        "projectDescription": "Medify is a health management application that helps users track their medical history, schedule appointments, and receive reminders for medication. This project is built with Laravel and Flutter, providing a web and android application for users to manage their health effectively.",
+        "projectDescription": "Medify is a health management application that helps users track their medical history, schedule appointments, and receive reminders for medication. This project is built with MERN stack and gemini api, providing a web and android application for users to manage their health effectively.",
 
         "projectTechnologies": [
             {
