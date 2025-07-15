@@ -1,0 +1,63 @@
+---
+const { title } = Astro.props;
+import "../styles/globals.css";
+import ChatButton from "../components/ChatButton.astro";
+import AnimatedBG from "../components/AnimatedBG.jsx";
+---
+
+<html lang="en" class="dark">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <meta
+            name="description"
+            content="Shaurya Rahlon is a full stack developer and technical volunteer from India, with experience in hackathons, web development, and open source projects."
+        />
+        <meta name="author" content="Shaurya Rahlon" />
+        <meta
+            name="keywords"
+            content="Shaurya Rahlon, Full Stack Developer, Technical Volunteer, Google Developer Groups, Optica Student Chapter, JIIT, Noida, India, MERN, Next.js, React.js, Node.js, MongoDB, Hackathon, Open Source, GitHub, Portfolio"
+        />
+        <meta property="og:title" content="Shaurya Rahlon - Full Stack Developer | Technical Volunteer" />
+        <meta property="og:url" content="https://shauryarahlon.dev/" />
+        <meta property="og:image" content="/ogimage.png" />
+        <meta property="og:description" content="Shaurya Rahlon is a full stack developer and technical volunteer from India, with experience in hackathons, web development, and open source projects." />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Shaurya Rahlon - Full Stack Developer | Technical Volunteer" />
+        <meta property="og:locale" content="en_US" />
+        <link rel="canonical" href="https://shauryarahlon.dev/" />
+        <title>{title || "Shaurya Rahlon - Full Stack Developer"}</title>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": "Shaurya Rahlon",
+                "email": "shauryarahlon.10@gmail.com",
+                "telephone": "+91 7905230216",
+                "url": "https://linkedin.com/in/shaurya-rahlon",
+                "sameAs": [
+                    "https://github.com/shauryarahlon",
+                    "https://linkedin.com/in/shaurya-rahlon"
+                ],
+                "jobTitle": "Full Stack Developer",
+                "alumniOf": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Jaypee Institute Of Information Technology"
+                },
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressCountry": "India"
+                }
+            }
+        </script>
+    </head>
+    <body class="bg-dark-fondo-primary">
+        <AnimatedBG client:load />
+        <main class="fade-in">
+            <slot />
+        </main>
+        <ChatButton />
+    </body>
+</html>
