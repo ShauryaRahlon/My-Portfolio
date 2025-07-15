@@ -1,7 +1,7 @@
 [
     {
         "id": "think-of-a-title",
-        "carouselImages": ["1.webp", "2.webp", "3.webp"],
+        "carouselImages": ["1.webp"],
         "projectRepo": "https://github.com/ShauryaRahlon/Notify/",
         "projectSite": "https://notify-snowy.vercel.app/",
         "projectTitle": "Notify - Contest Tracker",
