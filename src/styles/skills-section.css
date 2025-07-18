@@ -11,6 +11,7 @@
     gap: 4rem;
 }
 
+
 .skills-column {
     display: flex;
     flex-direction: column;
@@ -40,6 +41,8 @@
     list-style: none;
     background-color: var(--hover);
     border-radius: 13px;
+    transition: all 0.2s ease-in-out;
+
 }
 
 .skills-list.soft > li {
@@ -50,18 +53,16 @@
 }
 
 .skills-list.hard > li {
-    height: 5.5rem;
-    width: 5.5rem;
+    height: 6.5rem;
+    width: 6.5rem;
     padding: 0.5rem;
     font-size: 0.8rem;
     border-radius: 10px;
     color: var(--text_2);
-    background-color: #0000000b;
+    background-color: none;
 }
 
-body.dark .skills-list.hard > li {
-    background-color: #ffffff0d;
-}
+
 
 @media screen and (min-width: 668px) {
     .skills-container {
@@ -99,17 +100,28 @@ body.dark .skills-list.hard > li {
         opacity: 0;
         transition: opacity 0.2s ease-in-out;
         z-index: 1;
+        /* color: rgb(230, 0, 0); */
     }
 
     /* Remove these hover effects */
-    /*
+    
     .skills-list li:hover .skill-name {
         opacity: 1;
+        color: azure;
+
     }
 
     .skills-list li:hover img {
         opacity: 0.3;
         transform: scale(1.5) translate(50%, 50%);
     }
-    */
+   
 }
+
+@media (hover: none) and (pointer: coarse) {
+  .skills-list .skill-name {
+    opacity: 1 !important;
+    color: azure !important;
+  }
+}
+
