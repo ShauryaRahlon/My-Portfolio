@@ -507,7 +507,7 @@
       };
 
       const config = {
-        apiUrl: "http://localhost:3001/chat",
+        apiUrl: "https://my-portfolio-backend-gcti.onrender.com/chat",
         typingAnimationDuration: 2000,
         animationPreDelay: 1000,
         animationPostDelay: 500,
@@ -556,7 +556,8 @@
         setTimeout(() => {
           removeTypingAnimation();
 
-          const welcomeMessage = "Hi there! I'm Ginny, Shaurya's virtual AI assistant cause he cant afford a real one yet. How can I help you today?";
+          const welcomeMessage =
+            "Hi there! I'm Ginny, Shaurya's virtual AI assistant cause he cant afford a real one yet. How can I help you today?";
           const welcomeElement = createDanMessage(welcomeMessage);
           elements.chatMessages.appendChild(welcomeElement);
 
