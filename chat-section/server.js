@@ -11,7 +11,7 @@ app.use(express.json());
 const cors = require('cors');
 app.use(cors(
     {
-        origin: 'https://www.shauryax.studio/', // Allow all origins
+        origin: '*', // Allow all origins
         methods: 'GET,HEAD,PUT,PATCH,POST,DELETE',
         allowedHeaders: 'Origin, X-Requested-With, Content-Type, Accept'
     }
