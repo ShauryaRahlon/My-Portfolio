@@ -1,3 +1,7 @@
+---
+const BACKEND_URL = import.meta.env.BACKEND_URL || process.env.BACKEND_URL;
+---
+
 <div id="chat-container" class="fixed z-50">
   <button
     id="chat-button"
@@ -256,7 +260,7 @@
   }
 </style>
 
-<script is:inline>
+<script is:inline define:vars={{ BACKEND_URL }}>
   // Chat utility functions
   function createDanMessage(message) {
     const danMessageDiv = document.createElement("div");
@@ -507,7 +511,7 @@
       };
 
       const config = {
-        apiUrl: "https://my-portfolio-backend-gcti.onrender.com/chat",
+        apiUrl: BACKEND_URL,
         typingAnimationDuration: 2000,
         animationPreDelay: 1000,
         animationPostDelay: 500,
