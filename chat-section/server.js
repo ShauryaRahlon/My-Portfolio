@@ -70,8 +70,8 @@ app.post('/chat', async (req, res) => {
         chatHistory.push({ role: 'model', parts: [{ text: response }] });
 
         res.json({ reply: response });
-        console.log(`User: ${message}`);
-        console.log(`Bot: ${response}`);
+        // console.log(`User: ${message}`);
+        // console.log(`Bot: ${response}`);
     } catch (error) {
         console.error(error);
         res.status(500).json({ error: 'Failed to get response from Gemini' });
