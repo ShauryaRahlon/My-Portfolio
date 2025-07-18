@@ -9,6 +9,6 @@ import tailwind from "@astrojs/tailwind";
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://shauryarahlon.dev',
+  site: 'https://www.shauryax.studio/',
   integrations: [react(), tailwind(), sitemap()]
 });
