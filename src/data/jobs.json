@@ -1,13 +1,53 @@
 [
     {
+        "id": "metryai",
+        "jobPicture": "metryai.png",
+        "jobColor": "#6200ea",
+        "jobTitle": "SDE Intern",
+        "jobTime": "December 2025 - Present",
+        "jobCompany": "MetryAI",
+        "jobCompanySite": "",
+        "jobActivities": [
+            "Worked on automation pipelines and created LinkedIn engagement bots for social media.",
+            "Worked on the development of onboarding for the market page for SMBs."
+        ],
+        "jobTechnologies": [
+            {
+                "name": "Python",
+                "icon": "python"
+            },
+            {
+                "name": "Node.js",
+                "icon": "node"
+            },
+            {
+                "name": "React",
+                "icon": "react"
+            },
+            {
+                "name": "JavaScript",
+                "icon": "javascript"
+            },
+            {
+                "name": "Next.js",
+                "icon": "nextjs"
+            },
+            {
+                "name": "FastAPI",
+                "icon": "fastapi"
+            }
+        ]
+    },
+    {
         "id": "goo",
         "jobPicture": "gdg.png",
         "jobColor": "#10214c",
-        "jobTitle": "Full Stack Developer",
+        "jobTitle": "Cloud Coordinator",
         "jobTime": "August 2024 - Present",
         "jobCompany": "Google Developer Groups ",
         "jobCompanySite": "https://gdg-jiit.com/",
         "jobActivities": [
+            "Conducted and managed a workshop on GenAI for developers, and conducted Google Cloud Study Jams.",
             "Developed a comprehensive web application for GDG JIIT, enhancing event management and community engagement.",
             "Coordinated Bitbox 5.0, a premier national hackathon hosted under GDG-JIIT 128, with participation from over 1000+ developers and innovators.",
             "Pioneered a team that designed and upgraded the Google Developer Groups - JIIT website, which had an annualfootfall of 8000+ visitors and increased event registrations by 30%, compared to the previous year."
